@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner1.png" alt="Luan Tran — Software Engineering. Building systems that last. Reliability, Scalability, Maintainability." width="100%" />
+  <img src="./banner.png" alt="Luan Tran — Software Engineering. Building systems that last. Reliability, Scalability, Maintainability." width="100%" />
 </p>
 
 <p align="center">
