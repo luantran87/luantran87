@@ -4,7 +4,7 @@
   <a href="https://github.com/luantran-labs"><img src="https://img.shields.io/badge/GitHub-Labs-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Luan Tran Labs on GitHub"></a>
 </p>
 
-## Hi, I'm Luan Tran 👋
+## Hi there 👋
 
 **Software Engineer | .NET | Cloud Architecture | Applied AI**
 
