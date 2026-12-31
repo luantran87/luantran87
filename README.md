@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./banner.jpeg" alt="Luan Tran — Software Engineering. Building systems that last. Reliability, Scalability, Maintainability." width="100%" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/luantran87"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://luantran-labs.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-334155?style=for-the-badge" alt="Portfolio website"></a>
   <a href="https://github.com/luantran-labs"><img src="https://img.shields.io/badge/GitHub-Labs-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Luan Tran Labs on GitHub"></a>
