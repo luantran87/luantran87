@@ -1,14 +1,6 @@
-<p align="center">
-  <a href="https://www.linkedin.com/in/luantran87"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://luantran-labs.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-334155?style=for-the-badge" alt="Portfolio website"></a>
-  <a href="https://github.com/luantran-labs"><img src="https://img.shields.io/badge/GitHub-Labs-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Luan Tran Labs on GitHub"></a>
-</p>
-
 ## Hi there 👋
 
-**Software Engineer | .NET | Cloud Architecture | Applied AI**
-
-I'm a software engineer with 10+ years of experience developing enterprise applications. My background includes backend development, full-stack .NET applications, database design, and cloud deployment.
+I'm a software engineer with 15+ years of experience developing enterprise applications. My background includes backend development, full-stack .NET applications, database design, and cloud deployment.
 
 I focus on building software that solves real business problems, is easy to maintain, and can grow as requirements evolve. I'm also expanding my knowledge of applied AI, machine learning, and retrieval-augmented generation (RAG).
 
